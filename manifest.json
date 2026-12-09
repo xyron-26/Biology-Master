@@ -1,0 +1,69 @@
+{
+  "name": "Biology Master G12 BECA",
+  "short_name": "Bio Master",
+  "description": "Grade 12 Biology practice with 3,209 MCQs and Myanmar explanations across 6 chapters.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#060f1a",
+  "theme_color": "#060f1a",
+  "lang": "my",
+  "dir": "ltr",
+  "categories": [
+    "education",
+    "books",
+    "reference"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-192-maskable.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Chapter 1: Intro to Biology",
+      "url": "./chapter-1.html"
+    },
+    {
+      "name": "Chapter 2: Molecular Biology",
+      "url": "./chapter-2.html"
+    },
+    {
+      "name": "Chapter 3: Transport System",
+      "url": "./chapter-3.html"
+    },
+    {
+      "name": "Chapter 4: Diseases",
+      "url": "./chapter-4.html"
+    },
+    {
+      "name": "Chapter 5: Coordination",
+      "url": "./chapter-5.html"
+    },
+    {
+      "name": "Chapter 6: Biodiversity",
+      "url": "./chapter-6.html"
+    }
+  ]
+}
